@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output*.xlsx
+pypi_result.xlsx
+test_*.xlsx
+result*.xlsx
+
+# Package build
+build/
+dist/
+*.egg-info/
+
+# Vercel
+.vercel
+
+# Temporary files
+uploads/*
+results/*
+!uploads/.gitkeep
+!results/.gitkeep
